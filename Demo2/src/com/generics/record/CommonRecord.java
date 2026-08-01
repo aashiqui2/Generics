@@ -6,6 +6,7 @@ import java.util.Objects;
 public class CommonRecord<E> {
 	private E[] items;
 
+	@SuppressWarnings("unchecked")
 	public CommonRecord() {
 		this.items = (E[]) new Object[10];
 	}

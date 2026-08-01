@@ -9,6 +9,7 @@ public class Demo {
 		Book[] books = { new Book(1, "Java Basics"), 
 						new Book(2, "Java Advanced"), 
 						new Book(3, "Spring Basics") };
+		
 		Laptop[] laptops = { new Laptop(100, "HP"), 
 							new Laptop(200, "Dell"), 
 							new Laptop(300, "Apple") };
@@ -28,7 +29,7 @@ public class Demo {
 		Laptop output4 = (Laptop) findObject(laptops, laptopToFind);
 		System.out.println(output4);
 		
-		Laptop output5 = (Laptop) findObject(laptops, bookToFind);
+		Laptop output5 = (Laptop) findObject(laptops, bookToFind); //return null
 		System.out.println("check this-> "+output5);
 		
 		Book output6 = find(books, bookToFind);
