@@ -20,7 +20,7 @@ public class Book {
 
 	@Override
 	public int hashCode() {
-		return Objects.hash(id);
+		return Objects.hash(id);  // to make both object have same HASHCODE if id matches
 	}
 
 
@@ -33,7 +33,7 @@ public class Book {
 		if (getClass() != obj.getClass())
 			return false;
 		Book other = (Book) obj;
-		return id == other.id;
+		return id == other.id; // when id of both the object is equal then return true
 	}
 
 	@Override

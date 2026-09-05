@@ -20,7 +20,7 @@ public class Laptop {
 
 	@Override
 	public int hashCode() {
-		return Objects.hash(id);
+		return Objects.hash(id);  // to make both object have same HASHCODE if id matches
 	}
 
 	@Override
@@ -32,7 +32,7 @@ public class Laptop {
 		if (getClass() != obj.getClass())
 			return false;
 		Laptop other = (Laptop) obj;
-		return id == other.id;
+		return id == other.id; // when id of both the object is equal then return true
 	}
 
 	@Override
